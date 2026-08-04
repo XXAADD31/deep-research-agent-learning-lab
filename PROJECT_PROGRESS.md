@@ -8,7 +8,7 @@ credentials.
 ## State
 
 - Branch: `main`
-- Repository initialized locally on `main`; initial commit is the next local action.
+- Verified implementation baseline commit: `1ec8250` (`build agent learning lab and research demo`).
 - No remote, push, or deployment yet.
 - Python 3.13.5 and pip 25.1.1 found.
 - Dependencies are installed in ignored `.venv`; `pip check` reports no broken requirements.
