@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deep Research Agent</title>
+  <meta name="description" content="A source-grounded Deep Research Agent portfolio project.">
+  <link rel="stylesheet" href="/static/styles.css?v=2">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">AI AGENT LEARNING LAB · PORTFOLIO PROJECT</p>
+      <h1>把一个问题，研究成一份<br><span>有来源的答案。</span></h1>
+      <p class="intro">规划问题、并行检索、整理证据、反思缺口，最后输出带引用的研究报告。</p>
+    </header>
+
+    <section class="workspace" aria-labelledby="research-title">
+      <div class="panel input-panel">
+        <div class="panel-heading">
+          <span>01</span>
+          <h2 id="research-title">提出研究问题</h2>
+        </div>
+        <form id="research-form">
+          <label for="question">你想深入了解什么？</label>
+          <textarea id="question" name="question" minlength="3" maxlength="1000" required
+            placeholder="例如：AI Agent 的显式工作流为什么比无限循环更容易测试？"></textarea>
+          <div class="form-row">
+            <label class="depth-option">
+              <input type="radio" name="depth" value="quick" checked>
+              <span><strong>Quick</strong><small>最多 3 次检索 / 5 个来源</small></span>
+            </label>
+            <label class="depth-option">
+              <input type="radio" name="depth" value="standard">
+              <span><strong>Standard</strong><small>最多 6 次检索 / 12 个来源</small></span>
+            </label>
+          </div>
+          <button id="submit-button" type="submit">开始研究 <span>→</span></button>
+          <p class="limits">公开演示：单 IP 每日最多 3 次，任务保留 30 分钟。</p>
+        </form>
+      </div>
+
+      <div class="panel result-panel" aria-live="polite">
+        <div class="panel-heading">
+          <span>02</span>
+          <h2>研究进度与报告</h2>
+        </div>
+        <div id="empty-state" class="empty-state">
+          <div class="orbit" aria-hidden="true"><i></i><b></b></div>
+          <p>提交问题后，这里会显示研究阶段、引用来源和最终报告。</p>
+        </div>
+        <div id="progress-view" class="hidden">
+          <div class="status-line"><span id="stage">等待开始</span><strong id="progress">0%</strong></div>
+          <div class="progress-track"><div id="progress-bar"></div></div>
+          <ol id="timeline"></ol>
+        </div>
+        <div id="error-view" class="error hidden"></div>
+        <article id="report-view" class="report hidden"></article>
+        <div id="report-actions" class="actions hidden">
+          <button id="copy-report" type="button">复制 Markdown</button>
+          <button id="download-report" type="button">下载 .md</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>PLANNER</span><span>SEARCH</span><span>EVIDENCE</span><span>REFLECTION</span><span>REPORT</span>
+    </footer>
+  </main>
+  <script src="/static/app.js?v=2" defer></script>
+</body>
+</html>

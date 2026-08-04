@@ -1,0 +1,22 @@
+[
+  {"id": "current-zh-01", "language": "zh", "category": "current_fact", "question": "截至今天，Python 最新稳定版本有哪些重要变化？"},
+  {"id": "current-en-02", "language": "en", "category": "current_fact", "question": "What are the latest stable features of the OpenAI Agents SDK?"},
+  {"id": "current-zh-03", "language": "zh", "category": "current_fact", "question": "当前主流 Agent 框架如何支持人工审批？"},
+  {"id": "current-en-04", "language": "en", "category": "current_fact", "question": "Which current Python versions are supported by FastAPI?"},
+  {"id": "compare-zh-01", "language": "zh", "category": "comparison", "question": "比较 ReAct 与 Plan-and-Solve 的控制流程、成本和适用场景。"},
+  {"id": "compare-en-02", "language": "en", "category": "comparison", "question": "Compare handoffs with agents-as-tools in an agent orchestration system."},
+  {"id": "compare-zh-03", "language": "zh", "category": "comparison", "question": "LangGraph 显式状态图与自由 Agent Loop 各有什么优缺点？"},
+  {"id": "compare-en-04", "language": "en", "category": "comparison", "question": "Compare vector retrieval and keyword retrieval for a small knowledge base."},
+  {"id": "technical-zh-01", "language": "zh", "category": "technical_explanation", "question": "Tool Calling 从 JSON Schema 到工具结果回传的完整数据流是什么？"},
+  {"id": "technical-en-02", "language": "en", "category": "technical_explanation", "question": "How does Server-Sent Events differ from WebSockets for progress updates?"},
+  {"id": "technical-zh-03", "language": "zh", "category": "technical_explanation", "question": "如何为具有随机性的 Agent 编写稳定的自动化测试？"},
+  {"id": "technical-en-04", "language": "en", "category": "technical_explanation", "question": "Explain prompt injection risks when an agent reads web pages."},
+  {"id": "open-zh-01", "language": "zh", "category": "open_research", "question": "设计一个低成本但可审计的 Deep Research Agent 评测方案。"},
+  {"id": "open-en-02", "language": "en", "category": "open_research", "question": "Design a reliable architecture for a public research-agent demo with strict cost limits."},
+  {"id": "open-zh-03", "language": "zh", "category": "open_research", "question": "如何让 Agent 的引用真正支持对应结论，而不仅是附上一串链接？"},
+  {"id": "open-en-04", "language": "en", "category": "open_research", "question": "What evidence should an interview candidate present for an agent engineering portfolio?"},
+  {"id": "niche-zh-01", "language": "zh", "category": "niche", "question": "为什么 URL 规范化会影响多轮检索中的证据去重？"},
+  {"id": "niche-en-02", "language": "en", "category": "niche", "question": "How can a research agent preserve provenance when summaries are recursively compressed?"},
+  {"id": "niche-zh-03", "language": "zh", "category": "niche", "question": "单进程内存任务队列在 PaaS 重启时有哪些可观察的失败表现？"},
+  {"id": "niche-en-04", "language": "en", "category": "niche", "question": "What failure modes arise when parallel search tasks share one global timeout?"}
+]

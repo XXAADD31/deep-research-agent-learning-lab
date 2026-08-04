@@ -1,0 +1,33 @@
+# Project Progress
+
+## Current milestone
+
+Local implementation complete; external publication awaiting GitHub re-authentication and provider
+credentials.
+
+## State
+
+- Branch: `main`
+- Repository initialized locally on `main`; initial commit is the next local action.
+- No remote, push, or deployment yet.
+- Python 3.13.5 and pip 25.1.1 found.
+- Dependencies are installed in ignored `.venv`; `pip check` reports no broken requirements.
+
+## Completed
+
+- Week 1–4 learning labs, Deep Research workflow, FastAPI/SSE UI, evaluation tooling, CI/Render
+  configuration, and all learning/career documents implemented.
+- Four upstream repositories shallow-cloned into ignored `references/`; commits/licenses recorded.
+- `scripts/verify.ps1`: Ruff passed, 22 tests passed, secret scan passed, demo HTTP smoke passed.
+- Five-question credential-free quick evaluation passed.
+- Real Uvicorn path and 390px browser interaction passed; no browser console warnings/errors.
+
+## Blockers
+
+- `gh auth status` reports the active GitHub account token is invalid; remote creation/push cannot run.
+- Real OpenAI/Tavily evaluation and Render deployment require user-owned API Secrets and service access.
+
+## Next safe action
+
+Run `gh auth login -h github.com`, then create/push the public repository. Configure Render Secrets,
+deploy the verified commit, and execute the independent post-deploy checks in `docs/deployment.md`.
