@@ -1,5 +1,7 @@
 # Deep Research Agent Learning Lab
 
+[![CI](https://github.com/XXAADD31/deep-research-agent-learning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/XXAADD31/deep-research-agent-learning-lab/actions/workflows/ci.yml)
+
 一个面向 **AI Agent 应用工程师求职** 的 8 周源码复现仓库。它不是把热门仓库克隆后运行一次，
 而是通过“阅读源码 → 仿写核心 → 自动测试 → 自主扩展”，逐步完成手写 Agent Loop、
 OpenAI Agents SDK、LangGraph 和一个可部署的 Deep Research Agent。
